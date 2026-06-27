@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Reserved For Didi G ❤️</title>
+
+    <meta name="theme-color" content="#170021">
+    <meta name="description" content="A Special Birthday Surprise">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Great+Vibes&display=swap" rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"/>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="animations.css">
+    <link rel="stylesheet" href="scenes.css">
+</head>
+
+<body>
+
+    <!-- Background -->
+    <div id="bg"></div>
+
+    <!-- Floating Particles -->
+    <div id="particles"></div>
+
+    <!-- Main Container -->
+    <main id="app">
+
+        <!-- Intro Card -->
+        <section class="scene active" id="introScene">
+    <div class="intro-card">
+
+            <span class="tag">
+                🎀 Reserved For Didi G
+            </span>
+
+            <h1>
+                Happy Birthday
+            </h1>
+
+            <h2>Didi G ❤️</h2>
+
+            <p>
+                A little surprise made with love.
+            </p>
+
+            <button id="giftButton">
+                <i class="fa-solid fa-gift"></i>
+                Tap the Gift
+            </button>
+
+        </div>
+</section>
+
+<section class="scene hidden" id="loadingScene">
+
+    <div class="loading-box">
+
+        <h1>Loading Birthday Surprise...</h1>
+
+        <div class="progress">
+            <div id="progressBar"></div>
+        </div>
+
+        <p id="progressText">0%</p>
+
+    </div>
+
+</section>
+<section class="scene hidden" id="choiceScene">
+
+    <div class="intro-card">
+
+        <span class="tag">🎀 Welcome Didi G</span>
+
+        <h1>Happy Birthday</h1>
+
+        <h2>Ready?</h2>
+
+        <p>
+            Aaj tere liye do options hain... lekin soch samajh ke choose karna. 😼
+        </p>
+
+        <button id="normalWishBtn" class="choiceBtn">
+            😂 Normal Wish
+        </button>
+
+        <button id="specialWishBtn" class="choiceBtn special">
+            ❤️ Special Wish
+        </button>
+
+    </div>
+
+</section>
+<section class="scene hidden" id="normalScene">
+
+    <div class="intro-card">
+
+        <h1>😂 Oye Didi...</h1>
+
+        <p>
+            Normal wish chahiye? 😼
+            <br><br>
+            Itni mehnat ke baad bas normal wish? Naa ji!
+            Pehle Special Wish dekhni padegi. 😂❤️
+        </p>
+
+        <button id="goSpecialBtn" class="choiceBtn special">
+            Continue ❤️
+        </button>
+
+    </div>
+
+</section>
+<section class="scene hidden" id="specialScene">
+
+    <div class="intro-card">
+
+        <span class="tag">❤️ Only For Didi G</span>
+
+        <h1>Finally... 😌</h1>
+
+        <p>
+            Pata tha mujhe...
+            <br><br>
+            Tu idhar tak zaroor aayegi. ❤️
+            <br><br>
+            Ab shuru hota hai asli birthday surprise...
+        </p>
+
+        <button id="nextToCake" class="choiceBtn special">
+            Continue ✨
+        </button>
+
+    </div>
+
+</section>
+<section class="scene hidden" id="cakeScene">
+
+    <div class="intro-card">
+
+        <span class="tag">🎂 Birthday Time</span>
+
+        <h1>Make A Wish ✨</h1>
+
+        <div id="cake">
+            🎂
+        </div>
+
+        <p>
+            Pehle candles blow karo...
+            <br>
+            Fir cake cut karenge. ❤️
+        </p>
+
+        <button id="blowBtn" class="choiceBtn">
+            🕯 Blow Candles
+        </button>
+
+        <button id="cutCakeBtn" class="choiceBtn special" style="display:none;">
+            🍰 Cut Cake
+        </button>
+
+    </div>
+
+</section>
+<section class="scene hidden" id="letterScene">
+
+    <div class="intro-card">
+
+        <span class="tag">💌 Only For My Pagl Didi</span>
+
+        <h1>A Small Letter ❤️</h1>
+
+        <p id="letterText"></p>
+
+        <button id="galleryBtn" class="choiceBtn special">
+            Continue 📸
+        </button>
+
+    </div>
+
+</section>
+<section class="scene hidden" id="memoryScene">
+
+    <div class="intro-card">
+
+        <span class="tag">💖 Memories</span>
+<span class="tag">💻 Developer Console</span>
+
+<h1 id="memoryTitle">
+    SYSTEM REPORT
+</h1>
+
+<div id="consoleBox">
+
+<pre id="memoryText"></pre>
+
+</div>
+
+<button id="memoryBtn" class="choiceBtn special">
+    Continue 😂
+</button>
+        
+
+    </div>
+
+</section>
+
+    </main>
+
+    <!-- JS -->
+     <div id="hearts"></div>
+     <div id="fireworks"></div>
+     <div id="screenFade"></div>
+     <audio id="bgMusic" loop></audio>
+    <script src="script.js"></script>
+    <script src="story.js"></script>
+    
+</body>
+</html>

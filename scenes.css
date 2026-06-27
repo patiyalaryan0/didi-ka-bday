@@ -1,0 +1,81 @@
+/* =====================================
+   SCENES
+===================================== */
+
+.scene{
+    position:absolute;
+    inset:0;
+
+    display:none;
+
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+
+    padding:30px;
+}
+
+.scene.active{
+    display:flex;
+}
+
+.hidden{
+    display:none !important;
+}
+
+/* Loading */
+
+.loading-box{
+
+    width:420px;
+    max-width:90%;
+
+    text-align:center;
+
+    animation:fadeIn .8s ease;
+}
+
+.loading-box h1{
+
+    font-size:2rem;
+
+    margin-bottom:25px;
+}
+
+.progress{
+
+    width:100%;
+    height:14px;
+
+    background:rgba(255,255,255,.12);
+
+    border-radius:50px;
+
+    overflow:hidden;
+
+    margin:20px auto;
+
+}
+
+#progressBar{
+
+    width:0%;
+
+    height:100%;
+
+    border-radius:50px;
+
+    background:linear-gradient(90deg,#ff5ca8,#ffd166);
+
+    transition:.08s linear;
+
+}
+
+#progressText{
+
+    margin-top:18px;
+
+    font-size:1.2rem;
+
+    color:white;
+}

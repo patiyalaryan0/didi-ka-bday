@@ -1,0 +1,105 @@
+/* ========= GLOBAL ANIMATIONS ========= */
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(20px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+@keyframes float{
+    0%,100%{
+        transform:translateY(0);
+    }
+    50%{
+        transform:translateY(-12px);
+    }
+}
+
+@keyframes pulseGlow{
+    0%,100%{
+        box-shadow:0 0 20px rgba(255,92,168,.25);
+    }
+    50%{
+        box-shadow:0 0 45px rgba(255,92,168,.7);
+    }
+}
+
+@keyframes sparkle{
+    0%{
+        transform:scale(.8);
+        opacity:.3;
+    }
+    50%{
+        transform:scale(1.2);
+        opacity:1;
+    }
+    100%{
+        transform:scale(.8);
+        opacity:.3;
+    }
+}
+
+@keyframes pop{
+    0%{
+        transform:scale(.85);
+        opacity:0;
+    }
+    100%{
+        transform:scale(1);
+        opacity:1;
+    }
+}
+
+@keyframes rotateGift{
+    0%{
+        transform:rotate(-2deg);
+    }
+    50%{
+        transform:rotate(2deg);
+    }
+    100%{
+        transform:rotate(-2deg);
+    }
+}
+.scene{
+    opacity:0;
+    transform:scale(.96);
+    transition:opacity .6s ease, transform .6s ease;
+    pointer-events:none;
+}
+
+.scene.active{
+    opacity:1;
+    transform:scale(1);
+    pointer-events:auto;
+}
+
+.hidden{
+    display:none !important;
+}
+.choiceBtn,
+#giftButton,
+#blowBtn,
+#cutCakeBtn,
+#memoryBtn,
+#galleryBtn{
+
+    transition:.3s ease;
+}
+
+.choiceBtn:hover,
+#giftButton:hover,
+#blowBtn:hover,
+#cutCakeBtn:hover,
+#memoryBtn:hover,
+#galleryBtn:hover{
+
+    transform:translateY(-5px) scale(1.03);
+    box-shadow:0 12px 35px rgba(255,92,168,.35);
+
+}
